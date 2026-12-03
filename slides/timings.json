@@ -4,43 +4,50 @@
    "t": 0.0,
    "img": "01-1.jpg",
    "section": "intro/verse1",
-   "video": "01-1"
+   "video": "01-full",
+   "loop": false
   },
   {
    "t": 35.8,
    "img": "01-2.jpg",
    "section": "chorus",
-   "video": "01-2"
+   "video": "01-full",
+   "loop": false
   },
   {
    "t": 63.4,
    "img": "01-3.jpg",
    "section": "verse2",
-   "video": "01-3"
+   "video": "01-full",
+   "loop": false
   },
   {
    "t": 76.5,
    "img": "01-2.jpg",
    "section": "chorus2 (variant: 독자는 나 하나뿐…)",
-   "video": "01-2"
+   "video": "01-full",
+   "loop": false
   },
   {
    "t": 107.0,
    "img": "01-2.jpg",
    "section": "interlude",
-   "video": "01-2"
+   "video": "01-full",
+   "loop": false
   },
   {
    "t": 120.0,
    "img": "01-2.jpg",
    "section": "final chorus",
-   "video": "01-2"
+   "video": "01-full",
+   "loop": false
   },
   {
    "t": 130.5,
    "img": "01-4.jpg",
    "section": "outro (변경사항을 저장할까요 / 내일 이어서)",
-   "video": "01-4"
+   "video": "01-full",
+   "loop": false
   }
  ],
  "02": [
