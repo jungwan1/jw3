@@ -244,32 +244,44 @@
   {
    "t": 0.0,
    "img": "06-1.jpg",
-   "section": "verse1"
+   "section": "verse1",
+   "video": "06-full",
+   "loop": false
   },
   {
    "t": 41.2,
    "img": "06-2.jpg",
-   "section": "chorus"
+   "section": "chorus",
+   "video": "06-full",
+   "loop": false
   },
   {
    "t": 82.0,
    "img": "06-3.jpg",
-   "section": "verse2"
+   "section": "verse2",
+   "video": "06-full",
+   "loop": false
   },
   {
    "t": 124.9,
    "img": "06-2.jpg",
-   "section": "chorus"
+   "section": "chorus",
+   "video": "06-full",
+   "loop": false
   },
   {
    "t": 148.4,
    "img": "06-4.jpg",
-   "section": "bridge (고마워 나의 인생아)"
+   "section": "bridge (고마워 나의 인생아)",
+   "video": "06-full",
+   "loop": false
   },
   {
    "t": 177.3,
    "img": "06-5.jpg",
-   "section": "final (몽골의 밤하늘 아래)"
+   "section": "final (몽골의 밤하늘 아래)",
+   "video": "06-full",
+   "loop": false
   }
  ],
  "07": [
