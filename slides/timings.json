@@ -332,42 +332,58 @@
   {
    "t": 0.0,
    "img": "08-1.jpg",
-   "section": "intro/verse1"
+   "section": "intro/verse1",
+   "video": "08-full",
+   "loop": false
   },
   {
    "t": 25.6,
    "img": "08-1.jpg",
-   "section": "pre-chorus (어디야 잠깐 나와)"
+   "section": "pre-chorus (어디야 잠깐 나와)",
+   "video": "08-full",
+   "loop": false
   },
   {
    "t": 39.7,
    "img": "08-2.jpg",
-   "section": "chorus"
+   "section": "chorus",
+   "video": "08-full",
+   "loop": false
   },
   {
    "t": 70.0,
    "img": "08-3.jpg",
-   "section": "verse2"
+   "section": "verse2",
+   "video": "08-full",
+   "loop": false
   },
   {
    "t": 99.5,
    "img": "08-2.jpg",
-   "section": "chorus"
+   "section": "chorus",
+   "video": "08-full",
+   "loop": false
   },
   {
    "t": 130.5,
    "img": "08-3.jpg",
-   "section": "bridge (이번엔 내가 먼저 부를게)"
+   "section": "bridge (이번엔 내가 먼저 부를게)",
+   "video": "08-full",
+   "loop": false
   },
   {
    "t": 140.5,
    "img": "08-4.jpg",
-   "section": "final chorus"
+   "section": "final chorus",
+   "video": "08-full",
+   "loop": false
   },
   {
    "t": 170.0,
    "img": "08-4.jpg",
-   "section": "outro"
+   "section": "outro",
+   "video": "08-full",
+   "loop": false
   }
  ],
  "09": [
