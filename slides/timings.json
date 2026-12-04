@@ -207,27 +207,37 @@
   {
    "t": 0.0,
    "img": "05-1.jpg",
-   "section": "intro/verse1"
+   "section": "intro/verse1",
+   "video": "05-full",
+   "loop": false
   },
   {
    "t": 60.5,
    "img": "05-2.jpg",
-   "section": "chorus"
+   "section": "chorus",
+   "video": "05-full",
+   "loop": false
   },
   {
    "t": 80.9,
    "img": "05-3.jpg",
-   "section": "verse2"
+   "section": "verse2",
+   "video": "05-full",
+   "loop": false
   },
   {
    "t": 101.0,
    "img": "05-2.jpg",
-   "section": "chorus (quiet)"
+   "section": "chorus (quiet)",
+   "video": "05-full",
+   "loop": false
   },
   {
    "t": 119.5,
    "img": "05-4.jpg",
-   "section": "outro (big final build)"
+   "section": "outro (big final build)",
+   "video": "05-full",
+   "loop": false
   }
  ],
  "06": [
