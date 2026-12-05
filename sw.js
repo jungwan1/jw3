@@ -1,4 +1,4 @@
-const CACHE = "jw3-songs-v32";
+const CACHE = "jw3-songs-v33";
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();
