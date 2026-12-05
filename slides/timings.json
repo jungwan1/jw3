@@ -427,37 +427,51 @@
   {
    "t": 0.0,
    "img": "10-1.jpg",
-   "section": "verse1"
+   "section": "verse1",
+   "video": "10-full",
+   "loop": false
   },
   {
    "t": 26.6,
    "img": "10-2.jpg",
-   "section": "chorus"
+   "section": "chorus",
+   "video": "10-full",
+   "loop": false
   },
   {
    "t": 45.0,
    "img": "10-3.jpg",
-   "section": "verse2"
+   "section": "verse2",
+   "video": "10-full",
+   "loop": false
   },
   {
    "t": 60.7,
    "img": "10-2.jpg",
-   "section": "chorus"
+   "section": "chorus",
+   "video": "10-full",
+   "loop": false
   },
   {
    "t": 84.5,
    "img": "10-4.jpg",
-   "section": "bridge"
+   "section": "bridge",
+   "video": "10-full",
+   "loop": false
   },
   {
    "t": 101.7,
    "img": "10-5.jpg",
-   "section": "final chorus"
+   "section": "final chorus",
+   "video": "10-full",
+   "loop": false
   },
   {
    "t": 124.0,
    "img": "10-5.jpg",
-   "section": "outro"
+   "section": "outro",
+   "video": "10-full",
+   "loop": false
   }
  ],
  "11": [
