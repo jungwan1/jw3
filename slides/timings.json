@@ -390,27 +390,37 @@
   {
    "t": 0.0,
    "img": "09-1.jpg",
-   "section": "intro/verse1"
+   "section": "intro/verse1",
+   "video": "09-full",
+   "loop": false
   },
   {
    "t": 67.0,
    "img": "09-3.jpg",
-   "section": "verse2"
+   "section": "verse2",
+   "video": "09-full",
+   "loop": false
   },
   {
    "t": 107.0,
    "img": "09-2.jpg",
-   "section": "chorus"
+   "section": "chorus",
+   "video": "09-full",
+   "loop": false
   },
   {
    "t": 146.0,
    "img": "09-4.jpg",
-   "section": "bridge (종이를 펼쳐 보았어)"
+   "section": "bridge (종이를 펼쳐 보았어)",
+   "video": "09-full",
+   "loop": false
   },
   {
    "t": 160.0,
    "img": "09-5.jpg",
-   "section": "final (그 꿈도 나를 기다렸네)"
+   "section": "final (그 꿈도 나를 기다렸네)",
+   "video": "09-full",
+   "loop": false
   }
  ],
  "10": [
