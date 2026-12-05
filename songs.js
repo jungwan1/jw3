@@ -17,4 +17,5 @@ const SONGS = [
   { title: "접어 둔 꿈", audio: "audio/09.mp3", cover: "covers/09.jpg", duration: "3:33" },
   { title: "한 걸음씩", audio: "audio/10.mp3", cover: "covers/10.jpg", duration: "2:30" },
   { title: "잘했어", audio: "audio/11.mp3", cover: "covers/11.jpg", plain: true, duration: "2:36" },
+  { title: "목적지 없는", audio: "audio/12.mp3", cover: "ocean-bg.jpg", duration: "2:01" },
 ];
