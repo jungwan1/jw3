@@ -18,4 +18,5 @@ const SONGS = [
   { title: "한 걸음씩", audio: "audio/10.mp3", cover: "covers/10.jpg", duration: "2:30" },
   { title: "잘했어", audio: "audio/11.mp3", cover: "covers/11.jpg", plain: true, duration: "2:36" },
   { title: "목적지 없는", audio: "audio/12.mp3", cover: "ocean-bg.jpg", duration: "2:01" },
+  { title: "첫차 소리", audio: "audio/13.mp3", cover: "covers/13.jpg", plain: true, duration: "2:14" },
 ];
