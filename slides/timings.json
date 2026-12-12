@@ -517,5 +517,14 @@
    "video": "11-full",
    "loop": false
   }
+ ],
+ "13": [
+  {
+   "t": 0.0,
+   "img": "../covers/13.jpg",
+   "section": "full",
+   "video": "13-full",
+   "loop": false
+  }
  ]
 }
