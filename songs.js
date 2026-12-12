@@ -21,6 +21,6 @@ const SONGS = [
   { title: "첫차 소리", audio: "audio/13.mp3", cover: "covers/13.jpg", plain: true, duration: "2:14" },
   { title: "그 노래 기억하나요", audio: "audio/14.mp3", cover: "covers/14.jpg", plain: true, duration: "3:21" },
   { title: "눈이 오는 모스크바", audio: "audio/15.mp3", cover: "covers/15.jpg", plain: true, duration: "2:45" },
-  { title: "그때 넌 왜 웃었니", audio: "audio/16.mp3", cover: "ocean-bg.jpg", duration: "3:02" },
-  { title: "아무도 몰라준 날들", audio: "audio/17.mp3", cover: "ocean-bg.jpg", duration: "3:14" },
+  { title: "그때 넌 왜 웃었니", audio: "audio/16.mp3", cover: "covers/16.jpg", plain: true, duration: "3:02" },
+  { title: "아무도 몰라준 날들", audio: "audio/17.mp3", cover: "covers/17.jpg", plain: true, duration: "3:14" },
 ];
