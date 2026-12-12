@@ -19,4 +19,6 @@ const SONGS = [
   { title: "잘했어", audio: "audio/11.mp3", cover: "covers/11.jpg", plain: true, duration: "2:36" },
   { title: "목적지 없는", audio: "audio/12.mp3", cover: "ocean-bg.jpg", duration: "2:01" },
   { title: "첫차 소리", audio: "audio/13.mp3", cover: "covers/13.jpg", plain: true, duration: "2:14" },
+  { title: "그 노래 기억하나요", audio: "audio/14.mp3", cover: "covers/14.jpg", plain: true, duration: "3:21" },
+  { title: "눈이 오는 모스크바", audio: "audio/15.mp3", cover: "covers/15.jpg", plain: true, duration: "2:45" },
 ];
